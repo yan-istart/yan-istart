@@ -4,13 +4,13 @@
 
 网站：[istart.studio](https://istart.studio)
 
-## 项目
+## 按用途找项目
 
-- [启点笔记 / IStart Notes](https://github.com/yan-istart/IStart-Note-AI-Plugin)：Obsidian 知识沉淀、写作与跨设备辅助插件
-- [IMe](https://github.com/yan-istart/IMe)：面向 DeepSeek Harness 的本地优先记忆与执行插件
-- [kindle-ios-rescue](https://github.com/yan-istart/kindle-ios-rescue)：离线导出 iPhone Kindle 书单、高亮笔记与正文
-- [TileForge](https://github.com/yan-istart/TileForge)：超大静态图片的瓦片地图方案
-- [LEGO-MindCub3r](https://github.com/yan-istart/LEGO-MindCub3r)：基于 EV3 的自动解魔方
+- 想在 Obsidian 里用 AI 读笔记、写长文、做批注： [启点笔记 / IStart Notes](https://github.com/yan-istart/IStart-Note-AI-Plugin)。社区商店搜索名是 IStart-Note-AI。
+- 想给 DeepSeek Harness 加上本地记忆、技能复用和受控执行： [IMe](https://github.com/yan-istart/IMe)
+- 想把 iPhone Kindle 的书单和高亮完整导出到电脑： [kindle-ios-rescue](https://github.com/yan-istart/kindle-ios-rescue)
+- 想在线预览一张大到无法直接打开的静态图，例如超大星空图或医学影像： [TileForge](https://github.com/yan-istart/TileForge)
+- 想用 EV3 搭一台自动解魔方机器人： [LEGO-MindCub3r](https://github.com/yan-istart/LEGO-MindCub3r)
 
 ## 支持与交流
 
